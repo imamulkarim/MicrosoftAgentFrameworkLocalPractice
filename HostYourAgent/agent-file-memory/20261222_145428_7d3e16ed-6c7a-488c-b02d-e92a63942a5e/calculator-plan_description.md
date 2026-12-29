@@ -1,0 +1,1 @@
+﻿Plan for creating Calculator.cs and README.md

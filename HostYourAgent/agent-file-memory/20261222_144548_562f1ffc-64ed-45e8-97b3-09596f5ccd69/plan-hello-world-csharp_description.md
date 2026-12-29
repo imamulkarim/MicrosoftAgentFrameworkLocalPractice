@@ -1,0 +1,1 @@
+﻿Plan for creating a C# Hello World console app: findings, open questions, and steps.

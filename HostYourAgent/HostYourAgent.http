@@ -1,0 +1,6 @@
+@HostYourAgent_HostAddress = http://localhost:5084
+
+GET {{HostYourAgent_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
